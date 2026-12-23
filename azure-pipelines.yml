@@ -17,3 +17,15 @@ steps:
     effectivePomSkip: false
     sonarQubeRunAnalysis: false
 
+
+- task: TomcatDeployment@1
+  inputs:
+    TomcatUrl: 'http://48.198.116.5:8080/'
+    Username: 'tomcat'
+    Password: 'admin@123'
+    Warfile: 'target/*.war'
+    Context: '/app-use'
+    ServerVersion: '7OrAbove'
+
+
+

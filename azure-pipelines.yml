@@ -23,7 +23,7 @@ steps:
     TomcatUrl: 'http://48.198.116.5:8080/'
     Username: 'tomcat'
     Password: 'admin@123'
-    Warfile: 'target/*.war'
+    Warfile: 'target/myweb-8.6.13.war'
     Context: '/app-use'
     ServerVersion: '7OrAbove'
 

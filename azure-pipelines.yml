@@ -16,6 +16,10 @@ steps:
     mavenAuthenticateFeed: false
     effectivePomSkip: false
     sonarQubeRunAnalysis: false
+    
+- task: NodeTaskRunnerInstaller@0
+  inputs:
+    nodeVersion: '6'
 
 
 - task: TomcatDeployment@1
